@@ -1,4 +1,4 @@
-# Gratitude Notes
+# Gratitude On
 
 A full-stack serverless web app for sharing daily gratitude notes. Built as a personal project, now used daily by real users.
 
